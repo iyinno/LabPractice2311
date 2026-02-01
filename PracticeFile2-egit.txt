@@ -1,1 +1,2 @@
 Line added via EGit.
+"Second line via EGit."
